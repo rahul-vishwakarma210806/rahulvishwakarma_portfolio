@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LET'S TRADE BRO — Rahul Vishwakarma</title>
+<meta name="description" content="LET'S TRADE BRO: an independent Pine Script v6 TradingView indicator for Binance ETHUSDT market structure and volume analysis.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="LET'S TRADE BRO — Rahul Vishwakarma"><meta property="og:description" content="LET'S TRADE BRO: an independent Pine Script v6 TradingView indicator for Binance ETHUSDT market structure and volume analysis."><meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1226'/%3E%3Cpath d='M18 46V18h16a9 9 0 0 1 2 17.8L46 46' fill='none' stroke='%2322d3ee' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="logo" href="index.html" aria-label="Rahul Vishwakarma home"><span class="mark">RV</span><span class="lt"><b>Rahul Vishwakarma</b><small>CS &amp; AI · B.Tech</small></span></a>
+<button id="menu" class="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+<nav id="nav"><a href="index.html">Overview</a><a href="projects.html" class="on" aria-current="page">Project</a><a href="skills.html">Skills</a><a href="profiles.html">Profiles</a><a href="about.html">About</a><a href="terminal.html">Terminal</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main id="main" class="wrap">
+<section class="phero"><p class="mono muted">Featured project · Pine Script v6</p>
+<h1 class="h1s">LET'S TRADE BRO</h1>
+<p class="lead">An independent TradingView indicator for analyzing ETHUSDT market structure, volume behavior, price levels and potential trading opportunities.</p>
+<dl class="kv inline"><div><dt>Market</dt><dd>Binance ETHUSDT</dd></div><div><dt>Timeframe</dt><dd>30 minutes</dd></div><div><dt>Platform</dt><dd>TradingView</dd></div><div><dt>Language</dt><dd>Pine Script v6</dd></div></dl>
+</section>
+<section class="two">
+<div><h2>Overview</h2><p>LET'S TRADE BRO brings several kinds of market information onto a single TradingView chart: volume-based price levels, trend references, momentum readings, structure points and a signal dashboard. It is built for the Binance ETHUSDT market and tuned for the 30-minute chart.</p>
+<h2>The problem it addresses</h2><p>Reading volume, structure and trend across many separate tools is slow and easy to get wrong. This indicator puts those references in one place so a chart can be read faster and more consistently.</p></div>
+<div class="panel chartp" id="lab">
+<div class="phead"><span class="ptitle"><i class="dot"></i> Indicator layers</span><span class="muted mono">concept diagram</span></div>
+<svg id="chart" viewBox="0 0 640 300" role="img" aria-label="Illustrative candlestick chart showing the indicator layers the project uses"></svg>
+<div class="chips" id="layers" role="group" aria-label="Toggle chart layers">
+<button class="chip on" data-l="ema" aria-pressed="true">EMAs</button>
+<button class="chip on" data-l="poc" aria-pressed="true">POC</button>
+<button class="chip on" data-l="vwap" aria-pressed="true">Anchored VWAP</button>
+<button class="chip on" data-l="zones" aria-pressed="true">Zones</button>
+<button class="chip on" data-l="sig" aria-pressed="true">BUY / SELL</button>
+</div>
+<p class="note">Illustrative diagram with generated candles, not real market data. It shows how the layers sit on a chart.</p>
+</div>
+</section>
+<section><h2>Feature breakdown</h2><div class="grid3"><div class="panel"><h3>Volume &amp; structure</h3><ul class="flist"><li><span class="n">01</span>Multiple Point of Control (POC) levels</li><li><span class="n">02</span>Anchored VWAP analysis</li><li><span class="n">03</span>Daily, weekly, monthly and yearly reference levels</li><li><span class="n">04</span>Buyer, battle and seller zones</li><li><span class="n">05</span>High-volume candle detection</li><li><span class="n">06</span>Swing high and swing low identification</li><li><span class="n">07</span>Liquidity sweep detection</li></ul></div><div class="panel"><h3>Trend &amp; momentum</h3><ul class="flist"><li><span class="n">08</span>EMA 9, EMA 21, EMA 50 and EMA 200</li><li><span class="n">09</span>RSI and ATR indicators</li><li><span class="n">10</span>Fibonacci levels</li><li><span class="n">11</span>Bullish and bearish flag pattern approximations</li></ul></div><div class="panel"><h3>Signals &amp; tracking</h3><ul class="flist"><li><span class="n">12</span>Blue Whale volume/POC cluster signal</li><li><span class="n">13</span>BUY and SELL signals</li><li><span class="n">14</span>Entry, stop-loss and take-profit tracking</li><li><span class="n">15</span>Dashboard displaying relevant market information</li></ul></div></div></section>
+<section class="two">
+<div class="panel"><h3>Technologies used</h3><div class="tags"><span>TradingView</span><span>Pine Script v6</span><span>Technical analysis</span><span>Volume analysis</span><span>Market structure analysis</span></div></div>
+<div class="panel"><h3>Important notes</h3>
+<p class="small">This is an independent approximation inspired by the general idea of whale and volume analysis tools. It does not replicate Whale Scanner Pro or any proprietary indicator.</p>
+<p class="small">No backtest results, accuracy, win rate or returns are claimed. This is a learning project and not financial advice.</p></div>
+</section>
+<section class="two">
+<div class="panel"><h3>What I learned</h3><ul class="plain">
+<li>Working in Pine Script v6 and TradingView's execution model.</li>
+<li>Combining volume profile ideas, VWAP and moving averages in one coherent tool.</li>
+<li>Turning chart concepts such as swings, sweeps and flags into rules a program can check.</li>
+<li>Tracking entry, stop-loss and take-profit levels in code, and presenting information clearly on a dashboard.</li></ul></div>
+<div class="panel"><h3>Future improvements</h3><ul class="plain">
+<li>Systematic backtesting to measure how the signals actually behave.</li>
+<li>Alerts for BUY, SELL and Blue Whale signals.</li>
+<li>Testing on more timeframes and markets.</li>
+<li>Configurable inputs for each feature.</li></ul></div>
+</section>
+</main>
+<footer class="wrap foot"><span><i class="dot"></i> Rahul Vishwakarma · Greater Noida, India</span>
+<span class="links"><a class="" href="https://github.com/rahul-vishwakarma210806" target="_blank" rel="noopener noreferrer">GitHub</a><a class="" href="https://leetcode.com/u/rahul_vishwakarma_/" target="_blank" rel="noopener noreferrer">LeetCode</a><a class="" href="https://www.linkedin.com/in/rahul-vishwakarma-639b88382/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="mailto:rahulvishwakarma210806@gmail.com">Email</a></span></footer>
+<script src="app.js"></script></body></html>
